@@ -23,7 +23,7 @@ export default function TeacherDashboard() {
       });
   }, [router]);
 
-  if (!user) return <div style={{ padding: '40px' }}>Loading...</div>;
+  if (!user) return <div style={{ backgroundColor: '#f4f6f9', height: '100vh' }}></div>;
 
   const today = new Date().toISOString().split('T')[0];
 

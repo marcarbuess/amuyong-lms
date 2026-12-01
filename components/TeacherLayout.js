@@ -36,10 +36,10 @@ export default function TeacherLayout({ children, user, activePage }) {
       <div className="sidebar">
         <div className="sidebar-header"><h2>Teacher Panel</h2></div>
         <div className="menu-items">
-          <Link href="/teacher/dashboard" className={activePage === 'dashboard' ? 'active' : ''}>
+          <Link href="/teacher/dashboard" prefetch={true}>
             <i className="fas fa-home"></i> Dashboard
           </Link>
-          
+
           <div className="menu-category">Book History</div>
           <Link href="/teacher/book-history?filter=general" className={`sub-link ${activePage === 'my-books' ? 'active' : ''}`}>
             <i className="fas fa-book"></i> My Books

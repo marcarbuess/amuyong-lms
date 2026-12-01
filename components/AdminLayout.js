@@ -35,7 +35,7 @@ export default function AdminLayout({ children, user, activePage }) {
       <div className="sidebar">
         <div className="sidebar-header"><h2>Admin Panel</h2></div>
         <div className="menu-items">
-          <Link href="/admin/dashboard" className={activePage === 'dashboard' ? 'active' : ''}>
+          <Link href="/admin/dashboard">
             <i className="fas fa-home"></i> Dashboard
           </Link>
           

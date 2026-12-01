@@ -37,10 +37,10 @@ export default function LibrarianLayout({ children, user, activePage }) {
       <div className="sidebar">
         <div className="sidebar-header"><h2>Librarian Panel</h2></div>
         <div className="menu-items">
-          <Link href="/librarian/dashboard" className={activePage === 'dashboard' ? 'active' : ''}>
+          <Link href="/librarian/dashboard" prefetch={true}>
             <i className="fas fa-home"></i> Dashboard
           </Link>
-          
+
           <div className="menu-category">Manage Books</div>
           <Link href="/librarian/add-book" className={`sub-link ${activePage === 'add-book' ? 'active' : ''}`}>
             <i className="fas fa-plus-circle"></i> Add Book

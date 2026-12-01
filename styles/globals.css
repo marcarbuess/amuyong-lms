@@ -1,35 +1,16 @@
-/* Default Next.js styles */
-html,
-body {
+html, body {
   padding: 0;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
-    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
-  background-color: #f4f6f9; /* Matches your dashboard background */
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  background-color: #f4f6f9 !important; 
 }
 
 * {
   box-sizing: border-box;
 }
 
-/* The Loading Spinner */
-#__next:empty::after {
-  content: "";
-  display: block;
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  width: 40px;
-  height: 40px;
-  margin-top: -20px;
-  margin-left: -20px;
-  border: 4px solid #e4e4e7;
-  border-top: 4px solid #155724; /* Your dark green theme color */
-  border-radius: 50%;
-  animation: spin 1s linear infinite;
-}
-
-@keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+/* Remove the black background from Next.js */
+#__next {
+  background-color: #f4f6f9;
+  min-height: 100vh;
 }
