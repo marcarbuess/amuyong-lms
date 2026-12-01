@@ -6,7 +6,7 @@ export default function TeacherLayout({ children, user, activePage }) {
 
   const handleLogout = async () => {
     await fetch('/api/auth/logout');
-    router.push('/teacher/login');
+    router.push('/');
   };
 
   return (

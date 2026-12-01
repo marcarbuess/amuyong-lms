@@ -51,7 +51,7 @@ export default function AdminLogin() {
         .login-left p.subtitle { text-align: center; color: #666; font-size: 14px; margin-bottom: 30px; }
         .form-group { margin-bottom: 20px; }
         .form-group label { display: block; margin-bottom: 8px; font-weight: bold; color: #333; font-size: 14px; }
-        .form-group input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 15px; background-color: #f9f9f9; transition: 0.2s; }
+        .form-group input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 15px; background-color: #f9f9f9; transition: 0.2s; color: #000 !important; }
         .form-group input:focus { border-color: #1b361b; outline: none; background-color: #fff; }
         .btn-submit { background-color: #1b361b; color: white; border: none; padding: 14px; width: 100%; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer; margin-top: 10px; transition: background-color 0.2s; }
         .btn-submit:hover { background-color: #2e5c2e; }

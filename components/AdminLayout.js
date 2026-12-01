@@ -7,7 +7,7 @@ export default function AdminLayout({ children, user, activePage }) {
   const handleLogout = async () => {
     // We will create this API route later
     await fetch('/api/auth/logout');
-    router.push('/admin/login');
+    router.push('/');
   };
 
   return (
